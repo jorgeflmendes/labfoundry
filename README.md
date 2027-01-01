@@ -1,8 +1,37 @@
 <p align="center">
-  <img src="docs/assets/labfoundry-logo.png" alt="LabFoundry logo" width="480">
+  <img src="docs/assets/labfoundry-logo.png" alt="LabFoundry logo" width="420">
 </p>
 
-# LabFoundry
+<h1 align="center">LabFoundry</h1>
+
+<p align="center">
+  <strong>Deterministic procedural cyber-range compiler and GNS3 runtime.</strong>
+</p>
+
+<p align="center">
+  Compile YAML scenarios into GNS3 topologies, schedule real guest traffic, and export PCAPNG
+  captures with TLS key logs and execution records.
+</p>
+
+<p align="center">
+  <a href="https://github.com/jorgeflmendes/labfoundry/actions/workflows/ci.yml"><img src="https://github.com/jorgeflmendes/labfoundry/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-0F766E" alt="MIT license"></a>
+  <img src="https://img.shields.io/badge/Python-3.12%2B-20201D" alt="Python 3.12 or newer">
+  <img src="https://img.shields.io/badge/GNS3-2.2-20201D" alt="GNS3 2.2">
+</p>
+
+<p align="center">
+  <a href="https://jorgeflmendes.github.io/labfoundry/">Read the documentation</a>
+</p>
+
+<p align="center">
+  <a href="#getting-started">Getting started</a> ·
+  <a href="#resource-measurements">Resource measurements</a> ·
+  <a href="#development">Development</a> ·
+  <a href="#project-origins">Project origins</a>
+</p>
+
+## Overview
 
 LabFoundry compiles YAML scenarios into GNS3 topologies, schedules activity in the guests,
 and exports PCAP or PCAPNG captures with separate execution records. Applications run inside

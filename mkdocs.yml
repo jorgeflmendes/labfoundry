@@ -1,6 +1,9 @@
 site_name: LabFoundry
 site_description: Deterministic procedural cyber-range scenarios and network evidence on GNS3
 site_author: LabFoundry contributors
+site_url: https://jorgeflmendes.github.io/labfoundry/
+repo_url: https://github.com/jorgeflmendes/labfoundry
+repo_name: jorgeflmendes/labfoundry
 
 
 docs_dir: docs
