@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/labfoundry-logo.png" alt="LabFoundry logo" width="420">
+  <img src="https://raw.githubusercontent.com/jorgeflmendes/labfoundry/main/docs/assets/labfoundry-logo.png" alt="LabFoundry logo" width="420">
 </p>
 
 <h1 align="center">LabFoundry</h1>
@@ -15,6 +15,7 @@
 
 <p align="center">
   <a href="https://github.com/jorgeflmendes/labfoundry/actions/workflows/ci.yml"><img src="https://github.com/jorgeflmendes/labfoundry/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
+  <a href="https://pypi.org/project/labfoundry/"><img src="https://img.shields.io/pypi/v/labfoundry?color=0F766E" alt="PyPI version"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-0F766E" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/Python-3.12%2B-20201D" alt="Python 3.12 or newer">
   <img src="https://img.shields.io/badge/GNS3-2.2-20201D" alt="GNS3 2.2">
@@ -51,9 +52,8 @@ SSH is also available as a guest transport for command and file operations.
 
 ## Getting started
 
-Install from a local checkout with `python -m pip install -e .` (or directly via Git:
-`python -m pip install git+https://github.com/jorgeflmendes/labfoundry.git`). Once a release
-is published to PyPI, you will also be able to install it with `python -m pip install labfoundry`.
+Install a published release with `python -m pip install labfoundry`, or install from a local
+checkout with `python -m pip install -e .`.
 
 1. Follow the [installation guide](docs/getting-started/installation.md) for LabFoundry and
    your guest transport.

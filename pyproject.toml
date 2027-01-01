@@ -60,6 +60,12 @@ docs = [
 [project.scripts]
 labfoundry = "labfoundry.cli.main:app"
 
+[project.urls]
+Homepage = "https://github.com/jorgeflmendes/labfoundry"
+Documentation = "https://jorgeflmendes.github.io/labfoundry/"
+Repository = "https://github.com/jorgeflmendes/labfoundry"
+Issues = "https://github.com/jorgeflmendes/labfoundry/issues"
+
 [tool.setuptools.packages.find]
 where = ["src"]
 
