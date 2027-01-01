@@ -22,8 +22,9 @@ SSH is also available as a guest transport for command and file operations.
 
 ## Getting started
 
-Install a published release with `python -m pip install labfoundry` or install a source
-checkout with `python -m pip install -e .`.
+Install from a local checkout with `python -m pip install -e .` (or directly via Git:
+`python -m pip install git+https://github.com/jorgeflmendes/labfoundry.git`). Once a release
+is published to PyPI, you will also be able to install it with `python -m pip install labfoundry`.
 
 1. Follow the [installation guide](docs/getting-started/installation.md) for LabFoundry and
    your guest transport.
